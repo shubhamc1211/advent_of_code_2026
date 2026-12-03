@@ -6,5 +6,5 @@ internal interface IDay
 {
     public bool RunThis();
     public bool RunTest();
-    public void Solve(string[] lines, Processor processor);
+    public void Solve(Processor processor);
 }

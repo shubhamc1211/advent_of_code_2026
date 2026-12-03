@@ -14,7 +14,7 @@ internal class Day00Part01 : IDay
         return true;
         // return false;
     }
-    public void Solve(string[] lines, Processor processor)
+    public void Solve(Processor processor)
     {
         Console.WriteLine("\n-- Part 1 not Implemented");
     }

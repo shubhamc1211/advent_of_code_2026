@@ -29,13 +29,13 @@ internal class Program
         {
             Console.WriteLine($"--- Day {day} Part 2 ---");
             string[] lines = fileReader.ReadFile(path, dayPart2.RunTest());
-            dayPart2.Solve(lines, new Processor(lines));
+            dayPart2.Solve(new Processor(lines));
         }
         else
         {
             Console.WriteLine($"--- Day {day} Part 1 ---");
             string[] lines = fileReader.ReadFile(path, dayPart1.RunTest());
-            dayPart1.Solve(lines, new Processor(lines));
+            dayPart1.Solve(new Processor(lines));
         }
     }
 }
