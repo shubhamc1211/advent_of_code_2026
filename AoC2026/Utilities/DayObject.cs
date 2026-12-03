@@ -11,10 +11,10 @@ internal class DayObject(int day = 0)
     {
         switch (_day)
         {
-            // case 1:
-            // {
-            //     return part == 1 ? new Day01Part01() : new Day01Part02();
-            // }
+            case 1:
+            {
+                return part == 1 ? new Day01Part01() : new Day01Part02();
+            }
             // case 2:
             // {
             //     return part == 1 ? new Day02Part01() : new Day02Part02();
