@@ -15,10 +15,10 @@ internal class DayObject(int day = 0)
             {
                 return part == 1 ? new Day01Part01() : new Day01Part02();
             }
-            // case 2:
-            // {
-            //     return part == 1 ? new Day02Part01() : new Day02Part02();
-            // }
+            case 2:
+            {
+                return part == 1 ? new Day02Part01() : new Day02Part02();
+            }
             // case 3:
             // {
             //     return part == 1 ? new Day03Part01() : new Day03Part02();

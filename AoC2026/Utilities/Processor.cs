@@ -4,6 +4,11 @@ internal class Processor(string[] lines)
 {
     private string[] _lines = lines;
 
+    public string GetString()
+    {
+        return _lines[0];
+    }
+
     public string[][] Get2DStringArray(string sep = " ")
     {
         string[][] input = new string[_lines.Length][];
