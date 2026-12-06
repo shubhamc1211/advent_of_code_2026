@@ -21,6 +21,18 @@ internal class Processor(string[] lines)
         return input;
     }
 
+    public char[][] Get2DCharArray(string sep = " ")
+    {
+        char[][] input = new char[_lines.Length][];
+
+        for(int i = 0; i < _lines.Length; i++)
+        {
+            input[i] = _lines[i].ToCharArray();
+        }
+
+        return input;
+    }
+
     public int[] Get1DIntArray()
     {
         int[] input = new int[_lines.Length];
