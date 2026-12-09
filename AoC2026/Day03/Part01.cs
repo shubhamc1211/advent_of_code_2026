@@ -18,7 +18,7 @@ internal class Day03Part01 : IDay
     public void Solve(Processor processor)
     {
         // Console.WriteLine("\n-- Part 1 not Implemented");
-        char[][] map = processor.Get2DCharArray("");
+        char[][] map = processor.Get2DCharArray();
         int rows = map.Length;
         int cols = map[0].Length;
         int count = 0;

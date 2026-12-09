@@ -9,6 +9,11 @@ internal class Processor(string[] lines)
         return _lines[0];
     }
 
+    public string[] GetStringArray()
+    {
+        return _lines;
+    }
+
     public string[][] Get2DStringArray(string sep = " ")
     {
         string[][] input = new string[_lines.Length][];
@@ -21,7 +26,7 @@ internal class Processor(string[] lines)
         return input;
     }
 
-    public char[][] Get2DCharArray(string sep = " ")
+    public char[][] Get2DCharArray()
     {
         char[][] input = new char[_lines.Length][];
 
