@@ -5,8 +5,6 @@ namespace AoC2026.Day;
 
 internal class Day04Part02 : IDay
 {
-    string _colours = "roygbv";
-
     public bool RunThis()
     {
         // return false;
